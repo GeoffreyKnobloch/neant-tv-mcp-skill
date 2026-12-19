@@ -2,11 +2,17 @@
 
 Official agent skill for **[Neant TV](https://neant.tv)** (`tv.neant/signals-mcp` · `v2.2.0`) — One Application. Everything. Everywhere.
 
+[![Neant TV MCP connector](https://glama.ai/mcp/connectors/tv.neant/signals-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/tv.neant/signals-mcp)
+
 ## Install
 
 ```bash
 npx skills add GeoffreyKnobloch/neant-tv-mcp-skill
 ```
+
+## Browse & Inspect Online (Glama)
+
+Explore the verified **[Neant TV MCP Connector on Glama](https://glama.ai/mcp/connectors/tv.neant/signals-mcp)** to browse all 14 tool definitions, inspect its quality score & uptime, and test the live server online with [MCP Inspector](https://glama.ai/mcp/inspector) before connecting.
 
 ## What It Unlocks
 
@@ -22,6 +28,9 @@ Connect any MCP-capable AI agent to **`https://neant.tv/mcp`** (Streamable HTTP 
 ## Links
 
 - **Live MCP Endpoint:** https://neant.tv/mcp
+- **Claude Connectors Directory:** https://claude.ai/directory/neant-tv
+- **Glama Verified Listing:** https://glama.ai/mcp/connectors/tv.neant/signals-mcp
+- **skills.sh Page:** https://www.skills.sh/geoffreyknobloch/neant-tv-mcp-skill/neant-tv
 - **MCP Server Card (SEP-2127):** https://neant.tv/.well-known/mcp/server-card.json
 - **Website:** https://neant.tv
 - **Privacy Policy:** https://neant.tv/privacy
