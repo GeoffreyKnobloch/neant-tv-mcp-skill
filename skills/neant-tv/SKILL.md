@@ -24,7 +24,7 @@ Use the public **Neant TV** remote MCP server (`tv.neant/signals-mcp` · `v2.2.0
 | Search Neant TV Mixes and YouTube clips, replays & videos tailored to `mobile`, `pc`, or `tv` and language | `find_signals_to_watch` | Public |
 | Check real-time live audience surges vs 7-day baselines and what's on tonight across gaming, esports finals, launches, and creator events | `get_live_pulse` | Public |
 | Organize a zero-signup Secret Santa draw in 8 languages (`en`, `fr`, `de`, `es`, `it`, `pt`, `pl`, `ar`) with couple exclusions, wishlists & zero spoilers | `create_secret_santa` | Public |
-| Generate an instant zero-install browser/mobile/TV multiplayer lobby (Doom Ball, Void Strike, Cyber Attack Online, Xtrem Rally, Mystery Sins) | `create_instant_game_lobby` | Public |
+| Generate an instant zero-install browser/mobile/TV multiplayer lobby (Car Soccer 3D, Void Strike, Cyber Attack Online, Xtrem Rally, Mystery Sins) | `create_instant_game_lobby` | Public |
 | Inspect full media metadata, watch/embed URLs, and iframe HTML for a Mix slug, YouTube ID, or Twitch channel | `get_signal_embed` | Public |
 | Search Mix curators, YouTube channels, and live streamers (offline or live) | `discover_creators` | Public |
 | List Neant TV browser 3D games and active arenas with direct play URLs | `get_neant_tv_games_and_arenas` | Public |
