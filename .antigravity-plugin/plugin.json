@@ -3,10 +3,10 @@
   "name": "neant-tv",
   "displayName": "NEANT TV",
   "version": "2.2.0",
-  "description": "Launch zero-signup Watch Together rooms, discover live Twitch and YouTube hidden gems, run 8-language Secret Santa draws, and open instant 3D browser game lobbies.",
+  "description": "Official NEANT TV Watch Together rooms, live Twitch & YouTube hidden-gem discovery, 8-language Secret Santa draws, and instant zero-install 3D browser game lobbies.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Find underrated hidden-gem live streams on Twitch and YouTube right now",
+    "Find underrated hidden-gem live streams on NEANT TV right now",
     "Create a zero-signup Watch Together room on NEANT TV for a YouTube video",
     "Launch an instant Car Soccer 3D multiplayer browser lobby on NEANT TV"
   ],
@@ -19,6 +19,7 @@
   "repository": "https://github.com/GeoffreyKnobloch/neant-tv-mcp-skill",
   "license": "MIT",
   "keywords": [
+    "neant-tv",
     "watch-together",
     "twitch",
     "youtube",
