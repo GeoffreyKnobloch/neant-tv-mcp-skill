@@ -39,6 +39,10 @@
       "Launch a zero-install Car Soccer 3D lobby on Neant TV"
     ],
     "brandColor": "#070709",
-    "screenshots": []
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "screenshots": [
+      "./assets/preview.jpg"
+    ]
   }
 }
