@@ -7,6 +7,14 @@ Official agent skill for **[Neant TV](https://neant.tv)** (`tv.neant/signals-mcp
 
 ## Install
 
+### Google Antigravity Plugin (1-Command Install)
+
+```bash
+agy plugin install https://github.com/GeoffreyKnobloch/neant-tv-mcp-skill
+```
+
+### Agent Skill (`skills.sh`)
+
 ```bash
 npx skills add GeoffreyKnobloch/neant-tv-mcp-skill
 ```
