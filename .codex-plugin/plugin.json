@@ -7,6 +7,8 @@
     "url": "https://github.com/GeoffreyKnobloch"
   },
   "homepage": "https://neant.tv/mcp",
+  "documentationUrl": "https://neant.tv/mcp",
+  "icon": "./assets/logo.svg",
   "repository": "https://github.com/GeoffreyKnobloch/neant-tv-mcp-skill",
   "license": "MIT",
   "keywords": [
